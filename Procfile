@@ -1,1 +1,1 @@
-web: python bot_pruebas.py & gunicorn app:app
+web: gunicorn app:app
